@@ -2,11 +2,15 @@
 
 **Cartas físicas, três personagens e nove minigames educativos.** Projeto coletivo do curso Técnico em Desenvolvimento de Sistemas do SENAI Suzano, apresentado em dezembro de 2025.
 
+[![Página inicial do AURA com os três personagens](docs/screenshots/website-home-desktop.png)](website/README.md)
+
+Uma carta de papel pode iniciar uma atividade no celular. A criança lê o QR Code, aproxima a carta do leitor e escolhe um desafio. No jogo da memória, o dispositivo também responde com luzes. O objetivo é trabalhar atenção, memória, raciocínio e coordenação, preservando a experiência de manusear as cartas.
+
 <p align="center">
   <img src="hardware/aura-prototype-active-leds.jpeg" width="660" alt="Protótipo na apresentação de 2025 com Mobi, Nocti, Luno e os LEDs">
 </p>
 
-Uma carta de papel pode iniciar uma atividade no celular. A criança lê o QR Code, aproxima a carta do leitor e escolhe um desafio. No jogo da memória, o dispositivo também responde com luzes. O objetivo é trabalhar atenção, memória, raciocínio e coordenação, preservando a experiência de manusear as cartas.
+
 
 **Aprendizagem com Uso de Realidade Aumentada** é o nome histórico do TCC. O protótipo implementa reconhecimento de QR Code e validação por RFID. Não foi identificada uma implementação de realidade aumentada com sobreposição de objetos à câmera.
 

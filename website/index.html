@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#502499">
+  <meta name="description" content="Conheça o AURA, projeto educacional do SENAI Suzano que combina cartas físicas, três personagens e nove minigames.">
+  <title>Aprender é uma aventura · AURA</title>
+  <link rel="icon" href="./images/aura-icon.webp">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="sky" id="inicio">
+  <header class="wrap top">
+    <a class="brand" href="./index.html" aria-label="AURA, página inicial"><img src="./images/aura-icon.webp" width="46" height="46" alt="">AURA</a>
+    <button class="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="#inicio" aria-current="location">Início</a>
+      <a href="#personagens">Personagens</a>
+      <a href="#sobre">O projeto</a>
+      <a href="#app">Aplicativo</a>
+      <a href="#ajuda">Ajuda</a>
+    </nav>
+    <a id="account" class="account" href="./login.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg><span>Entrar</span></a>
+  </header>
+  <section class="hero wrap" id="conteudo" aria-labelledby="titulo">
+    <div class="intro">
+      <h1 id="titulo">Aprender é<br>uma <span>aventura!<svg viewBox="0 0 360 25" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M2 20Q147 -15 350 13Q370 20 344 19Q156 6 12 25Q0 26 2 20"/></svg></span></h1>
+      <p>Com o AURA, cada carta abre um mundo de descobertas. Junte-se a Nocti, Mobi e Luno em nove minigames educativos.</p>
+      <div class="actions">
+        <a class="button" href="#app"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Conheça o app</a>
+        <a class="more" href="#sobre">Como funciona <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+    <div class="scene">
+      <img class="cloud high" alt="" src="./images/cloud.webp">
+      <img class="cloud low" alt="" src="./images/cloud.webp">
+      <img class="friends" src="./images/aura-friends.webp" alt="Nocti, a coruja de capa azul, Mobi, o macaco em sua cadeira de rodas, e Luno, o elefante." fetchpriority="high" width="1200" height="1200">
+      <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
+    </div>
+  </section>
+  <img class="cloud edge" src="./images/cloud.webp" alt="">
+  <svg class="wave" viewBox="0 0 1440 106" preserveAspectRatio="none" aria-hidden="true"><path fill="#d0bcff" opacity=".6" d="M0 12C345 183 515 -40 892 31Q1244 114 1440 5V106H0Z"/><path fill="#fffcf6" d="M0 32C332 184 540 -26 894 56Q1220 132 1440 29V107H0Z"/></svg>
+</div>
+<main>
+  <section class="wrap section cast" id="personagens">
+    <div class="eyebrow">Personagens</div>
+    <h2>Conheça a turma</h2>
+    <p>Cada amigo tem três desafios para você explorar.</p>
+    <div class="trio">
+      <article>
+        <img src="./images/nocti.webp" alt="" loading="lazy">
+        <h3>Nocti</h3>
+        <p>A coruja observadora adora uma boa pista. Descubra números e treine seus reflexos com ela.</p>
+        <details><summary>Jogos da Nocti</summary><ul><li>Adivinhação mágica</li><li>Toque da coruja</li><li>Jogo da velha</li></ul></details>
+      </article>
+      <article>
+        <img src="./images/mobi.webp" alt="" loading="lazy">
+        <h3>Mobi</h3>
+        <p>O macaquinho aventureiro precisa de ajuda para escolher frutas, desviar de obstáculos e contar bananas.</p>
+        <details><summary>Jogos do Mobi</summary><ul><li>Pega banana</li><li>Alimente o macaco</li><li>Contagem de bananas</li></ul></details>
+      </article>
+      <article>
+        <img src="./images/luno.webp" alt="" loading="lazy">
+        <h3>Luno</h3>
+        <p>O elefante gentil vai desafiar sua memória. Encontre os pares e identifique figuras iguais.</p>
+        <details><summary>Jogos do Luno</summary><ul><li>Jogo da memória</li><li>Lembrança do elefante</li><li>Elefante comilão</li></ul></details>
+      </article>
+    </div>
+  </section>
+  <section id="sobre">
+    <div class="wrap section split">
+      <img class="tv" src="./images/friends-watching-tv.webp" alt="A turma do AURA reunida em frente à televisão" loading="lazy" width="900" height="985">
+      <div>
+        <div class="eyebrow">O projeto</div>
+        <h2>Da carta para a tela</h2>
+        <p>O AURA nasceu no SENAI Suzano em 2025. Nossa equipe queria que as crianças pudessem brincar com objetos de verdade enquanto aprendem no celular.</p>
+        <ol>
+          <li><strong>Escolha uma carta</strong>Leia o QR Code com a câmera do aplicativo.</li>
+          <li><strong>Aproxime a carta do leitor</strong>O dispositivo identifica a etiqueta RFID e libera o personagem.</li>
+          <li><strong>Escolha um minigame</strong>No jogo da memória, as luzes verdes indicam um par e as vermelhas convidam a tentar de novo.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="app">
+    <div class="app-box">
+      <div>
+        <div class="eyebrow">Aplicativo Android</div>
+        <h2>Leve a turma com você</h2>
+        <p>O app reúne os nove jogos. Na versão de demonstração, você pode escolher um personagem e simular a leitura da carta sem o leitor físico.</p>
+        <p class="availability" id="unavailable">O APK ainda não está disponível para download.</p>
+        <a hidden id="download" class="button">Baixar APK <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div id="qr" hidden><canvas aria-label="QR Code para o mesmo APK do botão de download"></canvas><span>Abra no celular</span></div>
+      <img src="./images/nocti.webp" alt="" loading="lazy" id="app-owl">
+    </div>
+  </section>
+  <section class="wrap section faq" id="ajuda">
+    <div class="eyebrow">Ajuda</div><h2>Dúvidas frequentes</h2>
+    <details><summary>Preciso de uma conta para jogar?</summary><p>Não. A conta pertence apenas ao site. O aplicativo tem seu próprio fluxo de acesso pelas cartas.</p></details>
+    <details><summary>Posso jogar pelo site?</summary><p>Os jogos ficam no aplicativo. Aqui você pode conhecer a turma e conferir a disponibilidade da versão para Android.</p></details>
+    <details><summary>Como jogar sem o leitor?</summary><p>Quando o aplicativo está conectado ao servidor em modo de demonstração, escolha um personagem e toque em “Simular leitura RFID”. As luzes simuladas aparecem na tela do jogo da memória.</p></details>
+    <details><summary>Como gerenciar meus dados?</summary><p>Consulte nossa <a href="./privacidade.html">página de privacidade</a> ou as <a href="./excluir-dados.html">orientações para exclusão</a>.</p></details>
+    <a data-contact hidden>Fale com a equipe</a>
+  </section>
+</main>
+<footer><div class="wrap footer-inner">
+  <a class="brand" href="./index.html" aria-label="AURA, página inicial"><img src="./images/aura-icon.webp" width="46" height="46" alt="">AURA</a>
+  <nav aria-label="Rodapé"><a href="./privacidade.html">Privacidade</a><a href="./termos.html">Termos de uso</a><a href="./excluir-dados.html">Exclusão de dados</a></nav>
+  <a class="edition" href="./legacy/index.html">Conheça a versão original — 2025</a>
+  <small>SENAI Suzano · TCC 2025</small>
+</div></footer>
+</body>
+</html>

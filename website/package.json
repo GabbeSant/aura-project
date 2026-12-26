@@ -1,0 +1,27 @@
+{
+  "name": "aura-institucional",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "build:legacy": "vite build --mode legacy",
+    "build:current": "vite build --mode current",
+    "dev:legacy": "vite --mode legacy",
+    "dev:current": "vite --mode current"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^5.2.0",
+    "@fontsource/lilita-one": "^5.2.0",
+    "firebase": "^12.0.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.0"
+  }
+}

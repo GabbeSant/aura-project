@@ -1,0 +1,7 @@
+{
+  "name":"aura-browser-tests",
+  "type":"module",
+  "private":true,
+  "scripts":{"test":"node browser.js"},
+  "devDependencies":{"playwright-core":"1.66.1","axe-core":"^4.10.0"}
+}

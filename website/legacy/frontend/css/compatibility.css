@@ -1,0 +1,148 @@
+/* Ajustes de funcionamento sobre as folhas de estilo de 2025. */
+[hidden] {
+  display: none !important;
+}
+.return-current {
+  display: block;
+  position: relative;
+  z-index: 4;
+  text-align: center;
+  padding: 14px;
+  background: #251754;
+  color: white;
+  font: 600 16px/1.4 sans-serif;
+}
+.auth-page .return-current {
+  box-sizing: border-box;
+  width: 100%;
+  flex-shrink: 0;
+}
+.auth-page .back-btn {
+  background: #4a3f7a;
+}
+.auth-page .btn:disabled {
+  background-color: #675b8d;
+  color: white;
+  opacity: 1;
+}
+.auth-page input:disabled::placeholder {
+  color: #5f567a;
+}
+.auth-page input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+.auth-page input:disabled {
+  color: #41386b;
+  opacity: 1;
+}
+html body.auth-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  height: auto;
+  overflow: auto;
+}
+.auth-page .auth-container {
+  flex: none;
+  margin: 60px auto 22px;
+}
+.auth-page .auth-col {
+  flex-basis: auto;
+}
+@media (min-width: 769px) {
+  .auth-page .auth-col {
+    flex-basis: 0;
+  }
+}
+.account-status {
+  color: #552c82;
+  text-align: center;
+  padding: 8px 0;
+}
+.modal[open] {
+  display: flex;
+  max-width: none;
+  max-height: none;
+  border: 0;
+}
+.modal-content {
+  color: #211945;
+  max-height: 95vh;
+  overflow: auto;
+}
+.close-btn {
+  border: 0;
+  background: transparent;
+}
+#apkStatus {
+  margin: 12px auto;
+}
+.apk-btn:disabled {
+  cursor: default;
+  opacity: 0.75;
+}
+.ajuda-texto a {
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+.ajuda-contato {
+  max-width: 100%;
+}
+.sobre .ajuda-img img {
+  max-width: 100%;
+}
+.profile-btn {
+  max-width: 180px;
+  overflow-wrap: anywhere;
+}
+.notification {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  max-width: 90%;
+  background: white;
+  color: #291347;
+  z-index: 10000;
+  padding: 14px;
+  border-radius: 12px;
+}
+@media (max-width: 900px) {
+  .sobre .ajuda-contato {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .auth-col,
+  .form-box,
+  .auth-container {
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+  }
+  .auth-page .auth-col {
+    flex-shrink: 0;
+  }
+  .form-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .character,
+  .section-title,
+  .section-subtitle,
+  .sobre-container,
+  .sobre-img-top {
+    opacity: 1;
+    transform: none;
+  }
+}

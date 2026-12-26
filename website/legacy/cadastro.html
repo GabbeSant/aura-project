@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro | AURA</title>
+
+<link rel="icon" href="./img/logo.png" type="image/png">
+
+    <link rel="stylesheet" href="./frontend/css/cadastro.css" />
+    <link rel="stylesheet" href="./frontend/css/compatibility.css">
+</head>
+  <body class="auth-page">
+    <div class="auth-container">
+      <div class="auth-col auth-col-left">
+        <button class="back-btn" onclick="window.location.href='index.html'">
+          ← Voltar
+        </button>
+        <h2>Cadastre seu usuário!</h2>
+        <p>
+          É um fato estabelecido há muito tempo que um leitor será distraído
+          pelo conteúdo legível de uma página.
+        </p>
+      </div>
+      <div class="auth-col auth-col-right">
+        <div class="form-box">
+          <div class="form-header">
+            <h3>CADASTRO</h3>
+            <a href="login.html" class="btn btn-primary">FAÇA LOGIN</a>
+          </div>
+          <p class="account-status" role="status">Conta indisponível nesta edição.</p>
+        <form method="post" id="signupForm">
+            <input disabled
+              type="text"
+              class="form-control"
+              id="name" maxlength="80"
+              aria-label="NOME COMPLETO" placeholder="NOME COMPLETO"
+              required
+            />
+            <input disabled
+              type="email"
+              class="form-control"
+              id="signupEmail"
+              aria-label="EMAIL" placeholder="EMAIL"
+              required
+            />
+            <input disabled
+              type="password"
+              class="form-control"
+              id="signupPassword"
+              aria-label="SENHA" placeholder="SENHA"
+              required
+            />
+            <button disabled type="submit" class="btn btn-dark btn-full">
+              CADASTRE
+            </button>
+
+            <div class="social-buttons">
+              <!-- GOOGLE -->
+              <div hidden class="social-btn google-btn">
+
+                Entrar com Google
+              </div>
+
+              <!-- FACEBOOK -->
+              <div hidden class="social-btn facebook-btn">
+
+                Entrar com Facebook
+              </div>
+            </div>
+          </form>
+
+          <div id="message" class="message"></div>
+        </div>
+      </div>
+    </div>
+  <a class="return-current" href="../index.html">Voltar à versão atual</a>
+  <script type="module" src="./backend/firebase.js"></script>
+</body>
+</html>

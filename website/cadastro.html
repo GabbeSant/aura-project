@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#502499">
+  <meta name="description" content="Conheça o AURA, projeto educacional do SENAI Suzano que combina cartas físicas, três personagens e nove minigames.">
+  <title>Criar conta · AURA</title>
+  <link rel="icon" href="./images/aura-icon.webp">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<div class="night">
+  <header class="wrap top"><a class="brand" href="./index.html" aria-label="AURA, página inicial"><img src="./images/aura-icon.webp" width="46" height="46" alt="">AURA</a><a class="more" href="./index.html">Voltar ao início</a></header>
+  <main class="paper wrap ">
+    <h1>Criar conta</h1>
+    <p>Esta conta dá acesso ao seu perfil no site.</p>
+    <p class="notice" role="status" id="notice">Conferindo disponibilidade…</p>
+    <form class="form" data-action="signup" method="post">
+      <fieldset disabled>
+        <label>Nome<input name="displayName" autocomplete="name" required maxlength="80" pattern=".*\S.*"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Senha com pelo menos 6 caracteres<input name="newPassword" type="password" autocomplete="new-password" required minlength="6"></label>
+        <button class="button">Criar conta</button>
+      </fieldset>
+      <p>Confira os <a href="./termos.html">termos de uso</a> e a <a href="./privacidade.html">página de privacidade</a>.</p>
+      <p>Já tem uma conta? <a href="./login.html">Entrar</a></p>
+    </form>
+  </main>
+</div>
+<footer><div class="wrap footer-inner">
+  <a class="brand" href="./index.html" aria-label="AURA, página inicial"><img src="./images/aura-icon.webp" width="46" height="46" alt="">AURA</a>
+  <nav aria-label="Rodapé"><a href="./privacidade.html">Privacidade</a><a href="./termos.html">Termos de uso</a><a href="./excluir-dados.html">Exclusão de dados</a></nav>
+  <a class="edition" href="./legacy/index.html">Conheça a versão original — 2025</a>
+  <small>SENAI Suzano · TCC 2025</small>
+</div></footer>
+</body>
+</html>

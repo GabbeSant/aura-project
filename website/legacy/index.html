@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA</title>
+
+    <link rel="icon" href="./img/logo.png" type="image/png">
+
+    <link rel="stylesheet" href="./frontend/css/home.css" />
+
+    <link rel="stylesheet" href="./frontend/css/compatibility.css">
+</head>
+
+  <body>
+    <!-- ========== HEADER (apenas 1x) ========== -->
+    <header class="navbar">
+      <div class="logo">AURA</div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#characters">Personagens</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#ajuda">Contato/Ajuda</a></li>
+          <li><a href="#app">App</a></li>
+        </ul>
+      </nav>
+
+      <!-- área de autenticação alinhada à direita -->
+      <div class="auth-area">
+        <!-- botão de login (visível quando deslogado) -->
+        <a id="loginBtn" href="login.html" class="login-btn">Login</a>
+
+        <!-- menu de perfil (visível quando logado) -->
+        <div id="profileMenu" class="profile-menu">
+          <button
+            id="profileBtn"
+            class="profile-btn"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span id="userName">Usuário</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+
+          <div id="dropdownMenu" class="dropdown" aria-hidden="true">
+            <a href="perfil.html" id="alterarDados"
+              >Alterar Dados</a
+            >
+            <button id="logoutBtn" class="logout">
+              Sair
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Espaço para mensagens (erro/sucesso) -->
+    <div
+      id="message"
+      style="position: fixed; top: 90px; right: 20px; z-index: 9999"
+    ></div>
+
+    <!-- ====== RESTO DO SITE (igual ao seu) ====== -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="text">
+          <h1>AURA</h1>
+          <h3>Aprendizagem com Uso de Realidade Aumentada</h3>
+          <p>
+            O AURA foi criado para tornar a aprendizagem mais divertida,
+            acessível e inclusiva, usando personagens que trazem histórias e
+            perspectivas únicas. Assim, as crianças aprendem com empatia.
+          </p>
+          <a href="#app" class="cta">Vamos começar?</a>
+        </div>
+
+        <div class="image">
+          <img src="./img/coruja.png" alt="Coruja AURA" />
+        </div>
+      </div>
+      <img src="./img/nuvem.png" alt="Nuvem" class="cloud left" />
+    </section>
+
+    <section class="characters" id="characters">
+      <h2 class="section-title">Nossos Personagens</h2>
+      <p class="section-subtitle">Conheça os amigos do AURA</p>
+
+      <div class="character nocti">
+        <div class="character-text">
+          <h3>Nocti</h3>
+          <p>
+            “Feche os olhos... escute. O que você ouve além dos sons? Eu te
+            ajudo a descobrir.”
+          </p>
+        </div>
+        <div class="character-img">
+          <img src="./img/coruja.png" alt="Nocti" />
+          <img
+            src="./img/nuvem.png"
+            class="cloud decor"
+            alt="Nuvem decorativa"
+          />
+        </div>
+      </div>
+
+      <div class="character mobi">
+        <div class="character-img">
+          <img src="./img/macaco.png" alt="Mobi" />
+          <img
+            src="./img/nuvem.png"
+            class="cloud decor"
+            alt="Nuvem decorativa"
+          />
+        </div>
+        <div class="character-text">
+          <h3>Mobi</h3>
+          <p>O macaquinho curioso e aventureiro!</p>
+        </div>
+      </div>
+
+      <div class="character elefante">
+        <div class="character-text">
+          <h3>Luno</h3>
+          <p>
+            Um elefante gentil que ensina a importância da memória e da amizade.
+          </p>
+        </div>
+        <div class="character-img">
+          <img src="./img/elefante.png" alt="Elefante Luno" />
+          <img
+            src="./img/nuvem.png"
+            class="cloud decor"
+            alt="Nuvem decorativa"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="sobre-container">
+        <h1>Sobre Nós</h1>
+        <p>
+          Somos uma equipe dedicada a tornar a educação mais inclusiva e
+          acessível por meio da tecnologia. O sistema AURA une um aplicativo
+          móvel e um dispositivo IoT, permitindo que crianças aprendam de forma
+          lúdica com cartas físicas interativas e minigames educativos. Nosso
+          objetivo é integrar aprendizado, diversão e inclusão, promovendo uma
+          experiência que respeita o ritmo e as necessidades de cada criança.
+        </p>
+
+      </div>
+
+      <div class="sobre-bottom">
+        <div class="sobre-img-top">
+          <img src="./img/amigos.png" alt="Personagens AURA assistindo TV" />
+        </div>
+
+        <div class="apk-button-container" id="app">
+          <button id="openModal" class="apk-btn" disabled>Baixar o aplicativo</button>
+          <p id="apkStatus" role="status">Download indisponível nesta edição.</p>
+        </div>
+
+        <!-- Modal APK -->
+        <dialog id="apkModal" aria-label="Aplicativo AURA" class="modal">
+          <div class="modal-content">
+            <button type="button" aria-label="Fechar" id="closeModal" class="close-btn">&times;</button>
+
+            <div class="modal-body">
+              <div class="modal-left">
+                <h3>Baixe o aplicativo AURA</h3>
+                <p>Clique abaixo para baixar o APK diretamente:</p>
+                <a
+                  rel="noopener noreferrer"
+                  class="download-link"
+                  target="_blank"
+                  >📦 Download do APK</a
+                >
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="modal-right">
+                <h3>Escaneie o QR Code</h3>
+                <img
+
+                  alt="QR Code do app AURA"
+                  class="qrcode-img"
+                />
+              </div>
+            </div>
+          </div>
+        </dialog>
+
+        <div class="ajuda-contato" id="ajuda">
+  <div class="ajuda-img">
+    <img src="./img/friends.png" alt="Personagens AURA felizes" />
+  </div>
+
+  <div class="ajuda-texto">
+    <h2>Ajuda & Contato</h2>
+    <ul>
+      <li data-contact>Contato indisponível</li>
+      <li>
+        <a href="https://www.tiktok.com/@auraeduca" target="_blank" rel="noopener noreferrer">
+          TikTok · @auraeduca
+        </a>
+      </li>
+      <li>
+        <a href="https://x.com/auraeducacao" target="_blank" rel="noopener noreferrer">
+          X · @auraeducacao
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/auraaprendizagem/" target="_blank" rel="noopener noreferrer">
+          Instagram · @auraaprendizagem
+        </a>
+      </li>
+      <li>
+        <a href="https://www.facebook.com/profile.php?id=61583683352640" target="_blank" rel="noopener noreferrer">
+          Facebook · AURA
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+        </div>
+    </section>
+<script type="module" src="./frontend/js/animations.js"></script>
+  <a class="return-current" href="../index.html">Voltar à versão atual</a>
+  <script type="module" src="./backend/firebase.js"></script>
+</body>
+</html>

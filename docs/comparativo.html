@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AURA • Comparações visuais</title>
+<style>
+  * {box-sizing:border-box}
+  body {min-height:100vh;margin:0;color:#fffaf1;background:linear-gradient(#0b0630,#432082);font:17px/1.55 system-ui,sans-serif}
+  main {max-width:1740px;margin:auto;padding:clamp(14px,4vw,60px)}
+  header {display:flex;gap:20px;align-items:center}
+  header img {width:clamp(66px,11vw,120px)}
+  h1 {font-size:clamp(1.45rem,4vw,2.7rem);line-height:1.12;margin:0}
+  strong,a {color:#ffdc78}
+  label {display:block;margin:20px 0 6px;font-weight:700}
+  select {max-width:100%;padding:11px 16px;border:0;border-radius:14px;color:#271545;background:#fff;font:inherit}
+  section {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  figure {margin:18px 0 0}
+  figcaption {font-weight:700;margin:0 0 8px}
+  figure a {display:block}
+  figure img {width:100%;max-height:66vh;object-fit:contain;display:block;border-radius:14px}
+  a:focus-visible,select:focus-visible {outline:3px solid #ffdc78;outline-offset:5px}
+  @media(max-width:730px){section{grid-template-columns:1fr;gap:4px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../mobile/assets/characters/nocti/nocti-greeting.png" alt="">
+    <div><strong>AURA · SENAI Suzano</strong><h1>Comparações visuais</h1></div>
+  </header>
+  <label for="case">Tela ou resolução</label>
+  <select id="case"></select>
+  <p id="note" aria-live="polite"></p>
+  <section aria-label="Comparação de capturas">
+    <figure><figcaption></figcaption><a><img></a></figure>
+    <figure><figcaption></figcaption><a><img></a></figure>
+  </section>
+  <p><a id="end" hidden>Ver fim da partida</a></p>
+  <p>Abra uma captura para vê-la no tamanho original. As jogadas podem variar entre registros.</p>
+</main>
+<script>
+  const samples = [
+  [
+    "360 × 640",
+    "screenshots/before/card-selection-360x640.png",
+    "screenshots/after/card-selection-360x640.png"
+  ],
+  [
+    "390 × 844",
+    "screenshots/before/card-selection-390x844.png",
+    "screenshots/after/card-selection-390x844.png"
+  ],
+  [
+    "430 × 932",
+    "screenshots/before/card-selection-430x932.png",
+    "screenshots/after/card-selection-430x932.png"
+  ],
+  [
+    "768 × 1024",
+    "screenshots/before/card-selection-768x1024.png",
+    "screenshots/after/card-selection-768x1024.png"
+  ],
+  [
+    "1024 × 768",
+    "screenshots/before/card-selection-1024x768.png",
+    "screenshots/after/card-selection-1024x768.png"
+  ],
+  [
+    "1366 × 768",
+    "screenshots/before/card-selection-1366x768.png",
+    "screenshots/card-selection.png"
+  ],
+  [
+    "1920 × 1080",
+    "screenshots/before/card-selection-1920x1080.png",
+    "screenshots/after/card-selection-1920x1080.png"
+  ],
+  [
+    "2560 × 1440",
+    "screenshots/before/card-selection-2560x1440.png",
+    "screenshots/after/card-selection-2560x1440.png"
+  ],
+  [
+    "3440 × 1440",
+    "screenshots/before/card-selection-3440x1440.png",
+    "screenshots/after/card-selection-3440x1440.png"
+  ],
+  [
+    "Boas-vindas",
+    "screenshots/before/welcome.png",
+    "screenshots/welcome.png"
+  ],
+  [
+    "Jogo da memória",
+    "screenshots/before/memory-game.png",
+    "screenshots/after/memory-game.png",
+    "screenshots/results/memory-game.png"
+  ],
+  [
+    "Pega banana",
+    "screenshots/before/banana-catch-game.png",
+    "screenshots/after/banana-catch-game.png",
+    "screenshots/results/banana-catch-game.png"
+  ],
+  [
+    "Jogo da velha",
+    "screenshots/before/tic-tac-toe.png",
+    "screenshots/after/tic-tac-toe.png",
+    "screenshots/results/tic-tac-toe.png"
+  ],
+  [
+    "Lembrança do elefante",
+    "screenshots/before/elephant-match-game.png",
+    "screenshots/after/elephant-match-game.png",
+    "screenshots/results/elephant-match-game.png"
+  ],
+  [
+    "Elefante comilão",
+    "screenshots/before/feed-elephant-game.png",
+    "screenshots/after/feed-elephant-game.png",
+    "screenshots/results/feed-elephant-game.png"
+  ],
+  [
+    "Alimente o macaco",
+    "screenshots/before/feed-monkey-game.png",
+    "screenshots/after/feed-monkey-game.png",
+    "screenshots/results/feed-monkey-game.png"
+  ],
+  [
+    "Contagem de bananas",
+    "screenshots/before/banana-counting-game.png",
+    "screenshots/after/banana-counting-game.png",
+    "screenshots/results/banana-counting-game.png"
+  ],
+  [
+    "Toque da coruja",
+    "screenshots/before/owl-tap-game.png",
+    "screenshots/after/owl-tap-game.png",
+    "screenshots/results/owl-tap-game.png"
+  ],
+  [
+    "Adivinhação mágica",
+    "screenshots/before/number-guessing-game.png",
+    "screenshots/after/number-guessing-game.png",
+    "screenshots/results/number-guessing-game.png"
+  ],
+  [
+    "Site institucional",
+    "screenshots/website-legacy-desktop.png",
+    "screenshots/website-home-desktop.png"
+  ]
+];
+  const choice = document.querySelector('select');
+  samples.forEach(([title],index)=>{
+    choice.add(new Option(index<9?'Escolha sua carta · '+title:title,index));
+  });
+  function refresh() {
+    const [name,before,after,result]=samples[choice.selectedIndex];
+    const site=name==='Site institucional';
+    const labels=site?['Entrega de 2025','Reformulação de 2026']:['Antes do ajuste','Depois do ajuste'];
+    document.querySelector('#note').textContent=site?
+      'O site de 2025 preserva o trabalho coletivo da equipe. A edição de 2026 teve assistência de IA.':
+      'Aplicativo em demonstração no Chrome. As duas capturas mostram a recuperação de 2026 em etapas diferentes.';
+    document.querySelectorAll('figure').forEach((figure,index)=>{
+      const image=figure.querySelector('img');
+      image.alt=name+' · '+labels[index];
+      image.src=index?after:before;
+      figure.querySelector('a').href=image.src;
+      figure.querySelector('figcaption').textContent=labels[index];
+    });
+    const link=document.querySelector('#end');
+    link.hidden=!result;
+    if (result) link.href=result;
+  }
+  choice.selectedIndex=5;
+  choice.addEventListener('change',refresh);
+  refresh();
+</script>
+</body>
+</html>

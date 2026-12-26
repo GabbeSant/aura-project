@@ -79,6 +79,7 @@ Thumbs.db
 *.bak
 *.swp
 *.pdf
+!/docs/academic/aura-original-banner-2025.pdf
 *.zip
 *.rar
 *.7z

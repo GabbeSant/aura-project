@@ -14,6 +14,14 @@ O projeto foi apresentado em 5 de dezembro de 2025 no curso Técnico em Desenvol
 
 A capa é a fonte da grafia. O texto menciona coordenação, dois desenvolvedores mobile, um responsável pelo site e um pelo IoT. Ele não associa cada função a um nome. A conta que assina commits de uma cópia não atribui a criação exclusiva de um componente.
 
+## Material de apresentação original — 2025
+
+O [banner original em PDF](aura-original-banner-2025.pdf) foi produzido durante o TCC. Os metadados do arquivo recebido, `AURA – Aprendizagem com Uso de Realidade Aumentada.pdf`, registram o Canva e a data de criação de 30 de outubro de 2025. O rodapé traz os créditos na ordem original — Gabriel S., Josué S., Cristian M., Vinicius P. e Lucas Z.
+
+A cópia preserva integralmente o PDF de uma página. A [prévia WebP](aura-original-banner-2025.webp) de 1260 × 1890 pixels reproduz a página inteira. O README a exibe com largura de 420 pixels.
+
+SHA-256 do PDF original e da cópia — `6f0b577c3a0f73fe78ad078b63dded11280eaeba32a36af84923e02fc2876c5b`
+
 ## Leitura das 42 páginas do exemplar local
 
 | Páginas do PDF | Conteúdo e confronto |

@@ -122,6 +122,18 @@ npm run dev
 
 A página apresenta os personagens, a proposta educacional, informações sobre o app e ajuda. Com a configuração do Firebase, oferece cadastro, entrada e edição de perfil. O botão de download e o QR correspondente aparecem quando há endereço HTTPS para o APK. Nenhum APK acompanhou o material. Para preparar hospedagem, use `npm run build` em `website/` e somente a saída `dist/`. Veja o [guia do site](website/README.md).
 
+## Material de apresentação original — 2025
+
+A equipe criou este banner no Canva em 30 de outubro de 2025, durante a elaboração do TCC no SENAI Suzano.
+
+<p align="center">
+  <a href="docs/academic/aura-original-banner-2025.pdf">
+    <img src="docs/academic/aura-original-banner-2025.webp" width="420" alt="Banner original do AURA com Mobi, Nocti e Luno e o lema “Personagens que ensinam, cartas que falam, tecnologia que inclui.”">
+  </a>
+</p>
+
+[Abrir o banner original em alta resolução (PDF, 10,7 MB)](docs/academic/aura-original-banner-2025.pdf)
+
 ## Testes e limites da recuperação
 
 Depois de instalar as dependências do servidor, rode da raiz o comando a seguir.
